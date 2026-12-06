@@ -1,0 +1,20 @@
+:root {
+    --atm-color-primary: #0f7a5a;
+    --atm-color-background: #f3f5f4;
+    --atm-color-border: #dde3e0;
+    --atm-color-muted: #66726c;
+    --atm-radius: 1.6rem;
+}
+
+// 1rem = 10px
+html {
+    font-size: 10px;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #121b17;
+    background: var(--atm-color-background);
+}
